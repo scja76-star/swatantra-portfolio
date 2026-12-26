@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=JetBrains+Mono:wght@400;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #F5F2EB;
+  --ink: #111111;
+  --red: #E63926;
+  --grn: #12783D;
+  --yel: #FACC15;
+  --blu: #1D4ED8;
+  --card: #FFFFFF;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--bg);
+  background-image: radial-gradient(rgba(17,17,17,0.13) 1px, transparent 1px);
+  background-size: 22px 22px;
+  color: var(--ink);
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  padding: 0 16px 100px;
+  overflow-x: hidden;
+}
+
+/* 1. BIOMETRIC UNSEAL GATE */
+#gate {
+  position: fixed; inset: 0; z-index: 9999;
+  background: #0D0D0F; color: #F5F2EB;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  transition: transform 0.7s cubic-bezier(0.76, 0, 0.24, 1);
+}
+#gate.unlocked { transform: translateY(-105%); pointer-events: none; }
+.gate-box {
+  max-width: 500px; width: 100%;
+  background: #16161A; border: 2.5px solid var(--yel);
+  border-radius: 22px; padding: 34px;
+  box-shadow: 12px 12px 0 var(--red);
+  font-family: 'JetBrains Mono', monospace;
+}
+.scan-log {
+  background: #09090B; border: 1px solid #27272A;
+  border-radius: 12px; padding: 12px; margin: 16px 0;
+  font-size: 12px; line-height: 1.6; color: #A1A1AA; min-height: 76px;
+}
+
+/* 2. FLOATING ROUNDED DOCK + CLASSIC TACTILE ANTI-LARP BADGE + EYES */
+.dock {
+  position: sticky; top: 14px; z-index: 100;
+  max-width: 880px; margin: 16px auto 30px;
+  background: rgba(255,255,255,0.94);
+  backdrop-filter: blur(10px);
+  border: 2.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 8px 18px;
+  display: flex; justify-content: space-between; align-items: center;
+  box-shadow: 5px 5px 0 var(--ink);
+  gap: 10px; flex-wrap: wrap;
+}
+.larp-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #FFF5F3; color: var(--ink);
+  border: 2px solid var(--ink); border-radius: 999px;
+  padding: 6px 14px;
+  font: 800 11.5px 'JetBrains Mono', monospace;
+  box-shadow: 3px 3px 0 var(--ink);
+  cursor: pointer; user-select: none;
+  transition: all 0.15s ease;
+}
+.larp-badge:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.larp-badge.clean {
+  background: #DCFCE7; border-color: var(--grn); color: var(--grn);
+  box-shadow: 3px 3px 0 var(--grn);
+}
+.status-dot {
+  width: 8px; height: 8px; background: var(--red); border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
+.larp-badge.clean .status-dot { background: var(--grn); }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+.eyes { display: inline-flex; gap: 5px; align-items: center; }
+.eye {
+  width: 24px; height: 24px; background: #fff;
+  border: 2.5px solid var(--ink); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+.pupil { width: 8px; height: 8px; background: var(--ink); border-radius: 50%; }
+
+/* 3. PILL BUTTONS & NEO-BRUTALIST CARDS */
+.pill {
+  border: 2px solid var(--ink);
+  background: var(--bg); color: var(--ink);
+  padding: 8px 16px; border-radius: 999px;
+  font: 700 12px 'JetBrains Mono', monospace;
+  cursor: pointer; text-decoration: none;
+  box-shadow: 3px 3px 0 var(--ink);
+  display: inline-flex; align-items: center; gap: 6px;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.15s;
+}
+.pill:hover, .pill.on {
+  background: var(--ink); color: #fff;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--red);
+}
+.pill.yel { background: var(--yel); color: var(--ink); }
+.pill.grn { background: #4ADE80; color: var(--ink); }
+
+.wrap { max-width: 880px; margin: 0 auto; }
+.card {
+  background: var(--card);
+  border: 2.5px solid var(--ink);
+  border-radius: 22px; padding: 30px;
+  box-shadow: 8px 8px 0 var(--ink);
+  margin-bottom: 32px; position: relative;
+}
+.card.dark {
+  background: #131316; color: #F5F2EB;
+  box-shadow: 8px 8px 0 var(--red);
+}
+.sticker {
+  position: absolute; top: -14px; right: 24px;
+  background: var(--yel); color: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 4px 13px; border-radius: 999px;
+  font: 800 11px 'JetBrains Mono', monospace;
+  box-shadow: 2px 2px 0 var(--ink);
+  transform: rotate(2deg);
+}
+.hand {
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem; color: var(--red);
+  display: inline-block; transform: rotate(-1.5deg);
+  margin-bottom: 4px;
+}
+
+h1 { font-size: clamp(2.4rem, 5vw, 3.3rem); line-height: 1.04; letter-spacing: -1.5px; margin-bottom: 14px; }
+h2 { font-size: 1.48rem; letter-spacing: -0.5px; margin-bottom: 8px; }
+p { line-height: 1.6; font-size: 0.98rem; }
+
+/* 4. GRIDS, POLAROIDS & ROI SIMULATOR */
+.hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px; align-items: center; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+.roi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+@media (max-width: 700px) { .hero-grid, .grid-2, .roi-grid { grid-template-columns: 1fr; } }
+
+.p-stack { position: relative; height: 235px; display: flex; align-items: center; justify-content: center; }
+.polaroid {
+  position: absolute; width: 185px; background: #fff;
+  border: 2.5px solid var(--ink); padding: 10px 10px 22px;
+  box-shadow: 6px 6px 0 var(--ink); cursor: pointer;
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.p-img {
+  height: 118px; border: 1.5px solid var(--ink);
+  display: flex; align-items: center; justify-content: center;
+  font: 700 11px 'JetBrains Mono', monospace; text-align: center; padding: 10px;
+}
+.polaroid span { display: block; text-align: center; font: 700 1.25rem 'Caveat', cursive; margin-top: 8px; color: var(--ink); }
+.pol-1 { transform: rotate(-8deg) translateX(-34px); }
+.pol-2 { transform: rotate(6deg) translateX(34px); z-index: 2; }
+.polaroid:hover { transform: scale(1.1) rotate(0deg) !important; z-index: 20; }
+
+.roi-stat {
+  background: #1D1D22; border: 1.5px solid #33333A;
+  border-radius: 14px; padding: 16px;
+  font-family: 'JetBrains Mono', monospace;
+}
+.roi-num { font-size: 1.6rem; font-weight: 800; color: #4ADE80; margin: 4px 0; }
+
+.bookshelf { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0; }
+.book-spine {
+  border: 2px solid var(--ink); border-radius: 12px;
+  padding: 9px 14px; cursor: pointer; font: 700 12px 'JetBrains Mono', monospace;
+  background: #FAF8F3; box-shadow: 3px 3px 0 var(--ink);
+  transition: transform 0.15s ease, background 0.15s;
+}
+.book-spine:hover, .book-spine.active { background: var(--yel); transform: translateY(-3px); }
+
+.panel { border: 2px solid var(--ink); border-radius: 14px; padding: 16px; font-size: 0.94rem; }
+.bar { height: 11px; background: #E4E4E7; border: 1.5px solid var(--ink); border-radius: 99px; overflow: hidden; margin: 10px 0 6px; }
+.fill { height: 100%; transition: width 0.35s ease; }
+
+.arena {
+  height: 140px; border: 2px dashed var(--ink); border-radius: 14px;
+  background: #FAF6EE; display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden; margin-top: 12px;
+}
+
+.self-seal {
+  position: relative;
+  margin-top: 24px;
+  background: #FFFDF9;
+  border: 3px solid var(--ink);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 9px 9px 0 var(--blu);
+}
+
+.my-sig {
+  font-family: 'Caveat', cursive;
+  font-size: 2.5rem; color: var(--blu);
+  display: inline-block; transform: rotate(-2deg);
+  border-bottom: 2.5px solid var(--ink);
+  padding: 0 18px 0 4px;
+}
