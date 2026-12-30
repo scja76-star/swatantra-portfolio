@@ -4,38 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Swatantra Jakhar — Builder &amp; Systems Console</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <div id="gate">
     <div class="gate-box">
       <div style="color:#FACC15;font-size:11.5px;font-weight:800">SWATANTRA_OS // OPERATOR CONSOLE</div>
       <h2 style="margin:8px 0;color:#fff;font-family:'Space Grotesk',sans-serif">Click to Unseal the Workbench.</h2>
-      <div class="scan-log" id="scanLog">
-        &gt; Initializing builder verification...<br>
-        &gt; Ready to mount live ROI &amp; decision sandboxes.
-      </div>
+      <div class="scan-log" id="scanLog">&gt; Initializing builder verification...<br>&gt; Ready to mount live ROI &amp; decision sandboxes.</div>
       <button class="pill yel" id="scanBtn" type="button">⚡ UNSEAL WORKBENCH</button>
     </div>
   </div>
 
   <div class="dock">
-    <button class="larp-badge" id="auditBtn" type="button" title="Tap to verify">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
-        <path d="M12 2L4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3z"/>
-        <path d="M9 12l2 2 4-4"/>
-      </svg>
-      <span id="auditTxt">ANTI-LARP PROTECTED</span>
+    <button class="larp-badge" id="auditBtn" type="button">
+      <span id="auditTxt">🛡️ ANTI-LARP PROTECTED</span>
       <span class="status-dot"></span>
     </button>
-
     <div style="display:flex;align-items:center;gap:12px">
-      <a href="#seal" style="font:700 11.5px 'JetBrains Mono',monospace;color:#111;text-decoration:none">⚡ BUILD TOGETHER ↓</a>
-      <div class="eyes">
-        <div class="eye"><div class="pupil"></div></div>
-        <div class="eye"><div class="pupil"></div></div>
-      </div>
+      <a href="#seal" style="font:800 11.5px 'JetBrains Mono',monospace;color:#111;text-decoration:none">⚡ BUILD TOGETHER ↓</a>
+      <div class="eyes"><div class="eye"><div class="pupil"></div></div><div class="eye"><div class="pupil"></div></div></div>
     </div>
   </div>
 
@@ -46,26 +37,17 @@
         <div>
           <span class="hand">"Swatantra" literally translates to self-governing / independent</span>
           <h1>Swatantra Jakhar.</h1>
-          <p>
-            17-year-old self-taught systems builder. I skipped two early years of formal classroom schooling and grew up outside feeder-school pipelines—so learning directly from dense books, physical farm labor, and live production code became my unfair advantage.
-          </p>
+          <p>17-year-old self-taught systems builder. I skipped two early years of formal schooling and grew up outside feeder-school pipelines—so learning directly from dense books, physical farm labor, and live code became my unfair advantage.</p>
           <div style="margin-top:18px;display:flex;gap:8px;flex-wrap:wrap">
             <a href="#roi" class="pill on">💸 Simulate My ROI</a>
-            <a href="#engine" class="pill">⚙️ Dilemma Engine</a>
-            <a href="#mindset" class="pill">📚 Books &amp; Scars</a>
-            <a href="#seal" class="pill">✍️ Self-Certification</a>
+            <a href="#engine" class="pill">⚙️ DilemmaEngine</a>
+            <a href="#lab" class="pill">🧪 Project Lab</a>
+            <a href="#seal" class="pill">✍️ Connect</a>
           </div>
         </div>
-
         <div class="p-stack">
-          <div class="polaroid pol-1">
-            <div class="p-img" style="background:#FEF3C7">🌾 ATOMS &amp; DIRT<br><br>[Working real agricultural fields at my grandparents' farm]</div>
-            <span>zero ego</span>
-          </div>
-          <div class="polaroid pol-2">
-            <div class="p-img" style="background:#DBEAFE">🌍 BITS &amp; LEVERAGE<br><br>[7,000+ global entrants &amp; deterministic SMB engines]</div>
-            <span>high slope</span>
-          </div>
+          <div class="polaroid pol-1"><div class="p-img" style="background:#FEF3C7">🌾 ATOMS &amp; DIRT<br><br>[Real agricultural fieldwork at my grandparents' farm]</div><span>zero ego</span></div>
+          <div class="polaroid pol-2"><div class="p-img" style="background:#DBEAFE">🌍 BITS &amp; LEVERAGE<br><br>[2,500+ students across 115 countries + $25k+ raised]</div><span>high slope</span></div>
         </div>
       </div>
     </div>
@@ -74,12 +56,8 @@
       <div class="sticker">CONVEX RETURN ENGINE</div>
       <span class="hand" style="color:#4ADE80">yeah — that's actually how the math works with me ↗</span>
       <h2>01 // Asymmetric Bet: Tiny Fuel In, Nonlinear Value Out</h2>
-      <p style="color:#A1A1AA;font-size:0.94rem;margin-bottom:14px">
-        Audited baseline: <b>$1,000</b> built <b>idmo-official.org</b> and reached <b>7,000+ problem-solvers across 110+ countries ($0.14/user)</b>. Click inside the engine—or fire the injector—to pump fuel into the curve and watch the return multiply:
-      </p>
-
+      <p style="color:#A1A1AA;font-size:0.94rem;margin-bottom:14px">Audited baseline: co-built <b>idmo-official.org</b> and scaled to <b>2,500+ students across 115 countries in under 3 months</b>, raising <b>$25,000+ in grants and in-kind sponsor value</b>. Click inside the engine to pump fuel into the curve:</p>
       <canvas id="cashCanvas" width="780" height="190" style="width:100%;height:190px;background:#09090B;border:2px solid #27272A;border-radius:14px;display:block;cursor:crosshair;margin-bottom:14px"></canvas>
-
       <div class="panel" style="background:#1D1D22;border-color:#FACC15;font-family:'JetBrains Mono',monospace">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
           <span style="font-size:12px;color:#E4E4E7">DEPLOYED INTO ME: <b id="cashIn" style="font-size:1.35rem;color:#FACC15">$2,500</b></span>
@@ -87,115 +65,67 @@
         </div>
         <input id="roiSlide" type="range" min="1000" max="50000" step="500" value="2500" style="width:100%;margin-top:10px;accent-color:#4ADE80;cursor:pointer">
       </div>
-
       <div class="roi-grid">
-        <div class="roi-stat">
-          <div style="font-size:11px;color:#A1A1AA">ESTIMATED VALUE CREATED</div>
-          <div class="roi-num" id="roiBurn">$112,000</div>
-          <div style="font-size:11px;color:#4ADE80" id="roiMult">44.8x asymmetric return</div>
-        </div>
-        <div class="roi-stat">
-          <div style="font-size:11px;color:#A1A1AA">COMPOUNDING REACH</div>
-          <div class="roi-num" id="roiUsers">21,400+</div>
-          <div style="font-size:11px;color:#D4D4D8">Active operators / users</div>
-        </div>
-        <div class="roi-stat">
-          <div style="font-size:11px;color:#A1A1AA">WHAT SHIPS AT THIS LEVEL</div>
-          <div id="roiShip" style="font-size:12.5px;font-weight:700;color:#FACC15;margin-top:6px;line-height:1.4">
-            Production SMB Decision Engine + Automated Global Loop
-          </div>
-        </div>
+        <div class="roi-stat"><div style="font-size:11px;color:#A1A1AA">ESTIMATED VALUE CREATED</div><div class="roi-num" id="roiBurn">$112,000</div><div style="font-size:11px;color:#4ADE80" id="roiMult">44.8x asymmetric return</div></div>
+        <div class="roi-stat"><div style="font-size:11px;color:#A1A1AA">COMPOUNDING REACH</div><div class="roi-num" id="roiUsers">21,400+</div><div style="font-size:11px;color:#D4D4D8">Active operators / users</div></div>
+        <div class="roi-stat"><div style="font-size:11px;color:#A1A1AA">WHAT SHIPS AT THIS LEVEL</div><div id="roiShip" style="font-size:12.5px;font-weight:700;color:#FACC15;margin-top:6px;line-height:1.4">Production SMB Decision Engine + Global Loop</div></div>
       </div>
     </div>
 
     <div class="card" id="engine">
-      <div class="sticker">30+ MERCHANTS INTERVIEWED</div>
-      <h2>02 // Dilemma Engine: Live Small-Business Crisis Sandbox</h2>
-      <p>
-        I distilled 200+ business books and sat face-to-face with <b>30+ brick-and-mortar business owners</b> (₹40L–₹4Cr revenue). Standard LLM wrappers hallucinate polite textbook fluff under margin pressure—so I constrained AI reasoning inside hard Python financial guardrails. Drag to stress-test:
-      </p>
-
+      <div class="sticker">30+ SMEs INTERVIEWED</div>
+      <h2>02 // DilemmaEngine: Live Small-Business Crisis Sandbox</h2>
+      <p><b>Operating principle:</b> <i>let the model be creative; keep the arithmetic deterministic.</i> Built after distilling 200+ business books and interviewing <b>30+ SMEs</b> (₹40L–₹4Cr revenue). Drag to stress-test:</p>
       <div class="panel" style="background:#FAF8F3;margin-top:14px;font-family:'JetBrains Mono',monospace;font-size:12px">
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
-          <label>CASH RUNWAY LEFT: <b id="vDays" style="color:#E63926">14 Days</b>
-            <input id="sDays" type="range" min="5" max="45" value="14" style="width:100%;margin-top:6px;accent-color:#111">
-          </label>
-          <label>SUPPLIER PRICE SHOCK: <b id="vHike" style="color:#E63926">+24%</b>
-            <input id="sHike" type="range" min="5" max="40" value="24" style="width:100%;margin-top:6px;accent-color:#111">
-          </label>
+          <label>CASH RUNWAY LEFT: <b id="vDays" style="color:#E63926">14 Days</b><input id="sDays" type="range" min="5" max="45" value="14" style="width:100%;margin-top:6px;accent-color:#111"></label>
+          <label>SUPPLIER PRICE SHOCK: <b id="vHike" style="color:#E63926">+24%</b><input id="sHike" type="range" min="5" max="40" value="24" style="width:100%;margin-top:6px;accent-color:#111"></label>
         </div>
       </div>
-
       <div class="grid-2">
-        <div class="panel" style="background:#FEF2F2">
-          <b style="color:#E63926;font-family:'JetBrains Mono',monospace">✗ GENERIC LLM WRAPPER</b>
-          <p id="llmLive" style="margin-top:8px"></p>
-          <div class="bar"><div id="lBar" class="fill" style="width:19%;background:#E63926"></div></div>
-          <small style="font-family:'JetBrains Mono',monospace">Survival Odds: <b id="lOdd">19%</b></small>
-        </div>
-        <div class="panel" style="background:#F0FDF4">
-          <b style="color:#12783D;font-family:'JetBrains Mono',monospace">✓ DILEMMA ENGINE (BOUNDED)</b>
-          <p id="detLive" style="margin-top:8px"></p>
-          <div class="bar"><div id="dBar" class="fill" style="width:93%;background:#12783D"></div></div>
-          <small style="font-family:'JetBrains Mono',monospace">Survival Odds: <b id="dOdd">93%</b></small>
-        </div>
+        <div class="panel" style="background:#FEF2F2"><b style="color:#E63926;font-family:'JetBrains Mono',monospace">✗ GENERIC LLM WRAPPER</b><p id="llmLive" style="margin-top:8px"></p><div class="bar"><div id="lBar" class="fill" style="width:19%;background:#E63926"></div></div><small style="font-family:'JetBrains Mono',monospace">Survival Odds: <b id="lOdd">19%</b></small></div>
+        <div class="panel" style="background:#F0FDF4"><b style="color:#12783D;font-family:'JetBrains Mono',monospace">✓ DILEMMA ENGINE (BOUNDED)</b><p id="detLive" style="margin-top:8px"></p><div class="bar"><div id="dBar" class="fill" style="width:93%;background:#12783D"></div></div><small style="font-family:'JetBrains Mono',monospace">Survival Odds: <b id="dOdd">93%</b></small></div>
       </div>
     </div>
 
-    <div class="card" id="mindset">
-      <div class="sticker">50+ BOOKS &amp; SCARS</div>
-      <h2>03 // Mental Models &amp; The Mistakes That Paid My Tuition</h2>
-      <p>Click a spine from my 50+ book stack—or try catching the runaway mistakes button below:</p>
-
-      <div class="bookshelf">
+    <div class="card" id="lab">
+      <div class="sticker">SHIPPED ARTIFACTS</div>
+      <h2>03 // The Project Lab &amp; Mental Models</h2>
+      <div class="grid-2">
+        <div class="panel" style="background:#FAF8F3"><b>01. DilemmaEngine</b><p style="font-size:0.9rem;margin-top:6px">Business crisis advisor validated with <b>30+ SMEs</b>—checks cash-flow math before an LLM improvises with money.</p></div>
+        <div class="panel" style="background:#FAF8F3"><b>02. EconBench</b><p style="font-size:0.9rem;margin-top:6px">Adversarial policy benchmark testing whether AI agents respect refund limits—<b>$0 unauthorized loss across 300 guarded trials</b>.</p></div>
+        <div class="panel" style="background:#FAF8F3"><b>03. LogosGTM</b><p style="font-size:0.9rem;margin-top:6px">Simulates the enterprise buying committee so "they'll probably love it" gets challenged before launch.</p></div>
+        <div class="panel" style="background:#FAF8F3"><b>04. IDMO (idmo-official.org)</b><p style="font-size:0.9rem;margin-top:6px"><b>2,500+ students across 115 countries in &lt;3 months</b>; <b>$25,000+</b> in grants &amp; in-kind sponsors (Hack Club 501(c)(3), Brilliant, Non-Trivial, Fydemy, RISE).</p><a href="https://idmo-official.org" target="_blank" rel="noopener" class="pill on" style="margin-top:8px;padding:5px 12px">Visit IDMO ↗</a></div>
+      </div>
+      <div class="bookshelf" style="margin-top:18px">
         <button class="book-spine active" data-b="0" type="button">📕 Psycho-Cybernetics</button>
         <button class="book-spine" data-b="1" type="button">📘 Principles (Dalio)</button>
         <button class="book-spine" data-b="2" type="button">📙 Almanack of Naval</button>
-        <button class="book-spine" data-b="3" type="button">🌾 Grandparents' Farm Rule</button>
+        <button class="book-spine" data-b="3" type="button">🌾 Grandparents' Farm</button>
       </div>
-      <div class="panel" id="bookOut" style="background:#FAF8F3;font-family:'JetBrains Mono',monospace;font-size:12.5px">
-        <b>PSYCHO-CYBERNETICS (MALTZ):</b> Self-image is an internal thermostat. Starting with a lower y-intercept in life shifts how surface filters scan a resume, but never caps your ceiling unless you let it.
-      </div>
-
-      <div class="arena">
-        <button class="pill" id="runBtn" type="button" style="background:#E63926;color:#fff">🏃‍♂️ Catch My Mistakes</button>
-      </div>
-      <div id="scars" style="display:none;margin-top:14px;padding-top:12px;border-top:2px dashed #111;font-size:0.93rem;line-height:1.65">
-        <span class="hand" style="color:#12783D">Caught me — everybody breaks things. Don't laugh, this built me:</span>
-        <p>• <b>Age 14 (200 Cold Emails at 2 AM, $0 Earned):</b> Borrowed a phone after midnight, pitched 200 businesses, got rejected 200 times. Cured me of empty pitching; taught myself Python instead.<br>
-        • <b>Early Ops Ghosting:</b> Handed out ambassador titles too early; rebuilt outreach around automated proof-of-execution.<br>
-        • <b>Scrap Syringe Hydraulics &amp; Fragrance Blends:</b> Early physical builds that leaked and failed—where I learned to debug reality without instructions.</p>
-      </div>
+      <div class="panel" id="bookOut" style="background:#FAF8F3;font-family:'JetBrains Mono',monospace;font-size:12.5px"><b>AVID READER (50+ BOOKS) — PSYCHO-CYBERNETICS:</b> Self-image acts like a thermostat. Starting with a lower y-intercept never caps your ceiling unless you let it.</div>
+      <div class="arena"><button class="pill" id="runBtn" type="button" style="background:#E63926;color:#fff">🏃‍♂️ Catch My Mistakes</button></div>
+      <div id="scars" style="display:none;margin-top:14px;padding-top:12px;border-top:2px dashed #111;font-size:0.93rem;line-height:1.65"><p>• <b>Age 14 (200 Cold Emails at 2 AM, $0):</b> Pitched 200 businesses on a borrowed phone, got rejected 200 times. Quit empty pitching; learned Python.<br>• <b>Early Ops Ghosting:</b> Trusted titles over output early on; rebuilt distribution around automated proof-of-execution.</p></div>
     </div>
 
-     <div class="self-seal" id="seal">
-      <div class="sticker" style="background:#1D4ED8;color:#fff">SELF-VERIFIED RECORD</div>
-            <div style="background:#131316;color:#F5F2EB;border:2px solid #111;border-radius:14px;padding:14px 18px;margin-bottom:18px;font:12px 'JetBrains Mono',monospace;box-shadow:4px 4px 0 #E63926">
-        <div style="color:#FACC15;font-weight:800;margin-bottom:4px">
-          ⏳ <span id="dustTimer">0.0</span>s SPENT ON THIS PAGE // COSMIC REALITY CHECK
-        </div>
-        You just spent <span id="dustInline" style="color:#4ADE80;font-weight:700">0</span> seconds here. Zoom out: very soon you, me, and every polished resume on Earth will be dust. Overthinking credentials or playing safe status games makes zero sense—just reach out, talk, and build something real while we're awake.
+    <div class="self-seal" id="seal" style="position:relative;margin-top:24px">
+      <div style="background:#131316;color:#F5F2EB;border:2px solid #111;border-radius:14px;padding:14px 18px;margin-bottom:18px;font:12px 'JetBrains Mono',monospace;box-shadow:4px 4px 0 #E63926">
+        <div style="color:#FACC15;font-weight:800;margin-bottom:4px">⏳ <span id="dustTimer">0.0</span>s SPENT HERE // COSMIC REALITY CHECK</div>
+        Zoom out: very soon you, me, and every resume on Earth will be dust. Just reach out, talk, and build something real while we're awake.
       </div>
-
-      <span class="hand" style="color:#1D4ED8">no external validation needed — I know the work put in</span>
-      <h2 style="font-size:1.65rem;line-height:1.28;margin:6px 0 16px">
-        "I, Swatantra Jakhar, hereby certify that I did all that I could with all that I had."
-      </h2>
+      <div class="sticker" style="background:#1D4ED8;color:#fff">SELF-VERIFIED RECORD</div>
+      <h2 style="font-size:1.65rem;line-height:1.28;margin:6px 0 16px">"I, Swatantra Jakhar, hereby certify that I did all that I could with all that I had."</h2>
       <div style="background:#F0FDF4;border:2px solid #12783D;border-radius:14px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:22px">
-        <div>
-          <div style="font:800 12px 'JetBrains Mono',monospace;color:#12783D">✓ YES, THAT IS TRUE — VERIFIED BY THE BUILDER</div>
-          <div style="font-size:13px;color:#333;margin-top:4px">Pedigree measures where you started. Agency measures your slope.</div>
-        </div>
+        <div><div style="font:800 12px 'JetBrains Mono',monospace;color:#12783D">✓ YES, THAT IS TRUE — VERIFIED BY THE BUILDER</div><div style="font-size:13px;color:#333;margin-top:4px">Avid reader (50+ books) • Jaipur, India → Global</div></div>
         <div class="my-sig">Swatantra Jakhar ✓</div>
       </div>
-
       <div style="border-top:2px solid #111;padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
-        <strong style="font:800 12px 'JetBrains Mono',monospace">CONNECT / BACK OR BUILD TOGETHER:</strong>
+        <strong style="font:800 12px 'JetBrains Mono',monospace">CONNECT / BUILD TOGETHER:</strong>
         <div style="display:flex;gap:8px;flex-wrap:wrap">
-          <a href="https://linkedin.com" target="_blank" rel="noopener" class="pill on">LinkedIn</a>
-          <a href="https://github.com" target="_blank" rel="noopener" class="pill">GitHub</a>
-          <button class="pill yel" id="copyMailBtn" data-mail="your.email@gmail.com" type="button">Copy Email</button>
-          <a href="mailto:your.email@gmail.com" class="pill">Direct Email</a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="pill on">GitHub ↗</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="pill">LinkedIn ↗</a>
+          <button class="pill yel" id="copyMailBtn" data-mail="officialoutreaching@gmail.com" type="button">📋 Copy Email</button>
+          <a href="mailto:officialoutreaching@gmail.com" class="pill">Direct Email ↗</a>
         </div>
       </div>
     </div>
